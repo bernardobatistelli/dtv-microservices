@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/dtv-api-gateway/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/dtv-api-gateway/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/dtv-api-gateway",
+  "projects": {
+    "contracts": {
+      "type": "library",
+      "root": "libs/contracts",
+      "entryFile": "index",
+      "sourceRoot": "libs/contracts/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/contracts/tsconfig.lib.json"
+      }
+    },
+    "dtv-api-gateway": {
+      "type": "application",
+      "root": "apps/dtv-api-gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/dtv-api-gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/dtv-api-gateway/tsconfig.app.json"
+      }
+    },
+    "poc": {
+      "type": "application",
+      "root": "apps/poc",
+      "entryFile": "main",
+      "sourceRoot": "apps/poc/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/poc/tsconfig.app.json"
+      }
+    },
+    "users": {
+      "type": "application",
+      "root": "apps/users",
+      "entryFile": "main",
+      "sourceRoot": "apps/users/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/users/tsconfig.app.json"
+      }
+    }
+  }
+}
