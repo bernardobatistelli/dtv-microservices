@@ -5,6 +5,8 @@ Este projeto é um **boilerplate para arquitetura de microserviços** usando Nes
 ## 🏗️ Arquitetura
 
 ### Visão Geral
+<img width="1025" height="549" alt="image" src="https://github.com/user-attachments/assets/116e93f5-9739-461f-9928-8755f49dc5ef" />
+
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │                        Internet/Client                          │
